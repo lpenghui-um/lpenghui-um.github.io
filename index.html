@@ -1,39 +1,186 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Penghui Li | Mechanical Engineering, University of Michigan</title>
-<meta name="description" content="Penghui Li is a mechanical engineering undergraduate at the University of Michigan working on biomechanics, soft wearable robotics, and control.">
-<meta name="author" content="Penghui Li">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2210%22%20fill%3D%22%2316221f%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2244%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2232%22%20fill%3D%22%23f8f2e7%22%20text-anchor%3D%22middle%22%3EPL%3C%2Ftext%3E%3C%2Fsvg%3E">
-<meta property="og:type" content="profile">
-<meta property="og:title" content="Penghui Li | Mechanical Engineering, University of Michigan">
-<meta property="og:description" content="Penghui Li is a mechanical engineering undergraduate at the University of Michigan working on biomechanics, soft wearable robotics, and control.">
-<meta property="og:url" content="https://lpenghui-um.github.io/">
-<meta property="og:image" content="https://lpenghui-um.github.io/assets/images/me-speaking.jpg">
-<link rel="canonical" href="https://lpenghui-um.github.io/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Penghui Li","alternateName":"李鹏辉","email":"mailto:lpenghui@umich.edu","affiliation":{"@type":"CollegeOrUniversity","name":"University of Michigan"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Sichuan University"},"knowsAbout":["Biomechanics","Soft robotics","Wearable robotics","Control"],"url":"https://lpenghui-um.github.io/","image":"https://lpenghui-um.github.io/assets/images/me-speaking.jpg"}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400&text=%E3%80%82%E4%B9%9F%E4%BA%8E%E5%81%87%E5%8A%9D%E5%90%9B%E5%96%84%E5%AD%90%E5%AD%A6%E5%BC%82%E6%9D%8E%E7%89%A9%E7%94%9F%E8%BE%89%E9%9D%9E%E9%B9%8F%EF%BC%8C&display=swap">
-<link rel="stylesheet" href="src/styles.css">
-</head>
-<body>
-<nav class="top" aria-label="Sections">
-  <div class="top-inner">
-    <a class="brand" href="#top">Penghui Li</a>
-    <span class="top-links"><a href="#research">Research</a><a href="#tools">Teaching</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#life">Outside the Lab</a></span>
-  </div>
-</nav>
-<main id="main"><header class="head with-photo" id="top"><div class="head-text"><h1>Penghui Li <span class="native" lang="zh">李鹏辉</span></h1><p class="role">Mechanical Engineering, University of Michigan<span class="dot">·</span>B.S.E. expected May 2027</p><p class="statement">I want to build machines that work with the human body. My research combines biomechanics, soft robotics, and control, and I like to test ideas on real hardware.</p><figure class="epigraph"><blockquote><p class="zh" lang="zh">君子生非异也，善假于物也。</p><p class="en">The wise are not born different from others; they are good at making use of things.</p></blockquote><figcaption>Xunzi, Encouraging Learning (劝学), 3rd century BCE</figcaption></figure><p class="links"><a href="mailto:lpenghui@umich.edu">lpenghui@umich.edu</a></p></div><figure class="head-photo"><img src="assets/images/me-speaking.jpg" alt="Penghui Li speaking at a podium" width="900" height="1125"></figure></header><section id="research" class="sec"><h2 class="sec-title">Research</h2><article class="r r-featured" id="shoulder"><figure class="hero"><div class="vid"><video src="assets/video/shoulder-gravity.mp4" poster="assets/images/shoulder-gravity-poster.jpg" width="1280" height="796" muted="" loop="" playsinline="" preload="none" aria-label="Gravity support with a 1 kg load. The arm is moved by hand and released, and the actuator holds it in place."></video><span class="tag">Real time</span><div class="ann" aria-hidden="true"><svg viewBox="0 0 1280 796" preserveAspectRatio="none"><line x1="1120" y1="190" x2="1001.4" y2="103.3"></line><polygon points="990,95 1005.5,97.6 997.2,109.0"></polygon></svg><span class="note middle" style="left:87.50%;top:26.38%">Soft actuator, inflated</span><span class="note middle" style="left:43.75%;top:76.63%">Let go anywhere: the arm stays</span></div></div><figcaption>Gravity support with a 1 kg load. The arm is moved by hand and released, and the actuator holds it in place.</figcaption></figure><div class="f-body"><div class="f-main"><p class="r-meta">FREE Lab<span class="dot">·</span>Advisor: Daniel Bruder<span class="dot">·</span>2026–present</p><h3>Soft Pneumatic Shoulder Assistance</h3><p class="r-what">Holding the arm up takes constant effort from the shoulder, and people with weak shoulders tire quickly. This soft fabric actuator inflates to carry the weight of the arm. I co-designed and built it, sized it from arm measurements, and worked out how the force measured on the bench becomes torque at the shoulder of a mannequin. I also added IMU posture sensing and a model that sets the pressure for each arm angle and load.</p><p class="r-status">Co-first author · IEEE Transactions on Soft Robotics, under review</p></div><div class="f-side"><ul class="nums"><li><b>14.6 N·m</b><span>held at 90° with 2 kg added (9.1 N·m needed)</span></li><li><b>245 N</b><span>at 207 kPa and 7 cm contraction</span></li><li><b>15.4 → 0.95 kPa</b><span>pressure error after load correction</span></li></ul></div></div><div class="strip"><figure class="thumb"><img src="assets/images/shoulder-making.jpg" alt="CNC heat sealing the actuator pattern into blue TPU-coated fabric" loading="lazy"><figcaption>CNC heat sealing</figcaption></figure><figure class="thumb"><div class="vid"><video src="assets/video/shoulder-planar.mp4" poster="assets/images/shoulder-planar-poster.jpg" muted="" loop="" playsinline="" preload="none" aria-label="Force–contraction test on a tensile tester"></video><span class="tag">Bench test</span></div><figcaption>Force–contraction test on a tensile tester</figcaption></figure><figure class="thumb"><img src="assets/images/shoulder-rest.jpg" alt="Actuator routed over the mannequin shoulder with the arm at rest" loading="lazy"><figcaption>Routing over the shoulder</figcaption></figure></div></article><article class="r r-featured" id="vest"><figure class="hero"><div class="vid"><video src="assets/video/vest-demo.mp4" poster="assets/images/vest-demo-poster.jpg" width="1280" height="720" muted="" loop="" playsinline="" preload="none" aria-label="The shoulder actuator, anchored only to the inflated vest, raises and lowers the arm with a 0.5 kg load (5.6 N·m at 90°)"></video><span class="tag">Real time</span><div class="ann" aria-hidden="true"><svg viewBox="0 0 1280 720" preserveAspectRatio="none"><line x1="150" y1="350" x2="271.1" y2="332.1"></line><polygon points="285,330 272.1,339.0 270.0,325.1"></polygon><line x1="695" y1="58" x2="483.4" y2="127.6"></line><polygon points="470,132 481.2,120.9 485.6,134.3"></polygon></svg><span class="note middle" style="left:11.72%;top:45.83%">Inflated vest</span><span class="note start" style="left:54.69%;top:6.94%">Actuator anchored only here</span></div></div><figcaption>The shoulder actuator, anchored only to the inflated vest, raises and lowers the arm with a 0.5 kg load (5.6 N·m at 90°)</figcaption></figure><div class="f-body"><div class="f-main"><p class="r-meta">FREE Lab<span class="dot">·</span>Advisor: Daniel Bruder<span class="dot">·</span>2026–present</p><h3>Inflatable Anchoring Vest</h3><p class="r-what">A soft wearable robot needs a firm place on the body to pull against, and ordinary straps slip. This 300 g vest is made of hexagonal air cells that tighten around the torso when inflated, so an actuator can attach anywhere on it. I co-designed the vest, generated its patterns from body measurements, modeled how tightly it grips, and built the motorized rig that compares it with a backpack harness.</p><p class="r-status">Third author · IEEE Robotics and Automation Letters, under review</p></div><div class="f-side"><ul class="nums"><li><b>66–86%</b><span>less sideways anchor slip than a backpack harness</span></li><li><b>300 g</b><span>vs. 1.5 kg for the harness</span></li><li><b>90°</b><span>arm lift with the actuator anchored only to the vest</span></li></ul></div></div><div class="strip"><figure class="thumb"><div class="vid"><video src="assets/video/vest-inflate.mp4" poster="assets/images/vest-inflate-poster.jpg" muted="" loop="" playsinline="" preload="none" aria-label="Cells round out and the vest closes onto the torso"></video><span class="tag">Inflating</span></div><figcaption>Cells round out and the vest closes onto the torso</figcaption></figure><figure class="thumb"><div class="vid"><video src="assets/video/vest-rig-harness.mp4" poster="assets/images/vest-rig-harness-poster.jpg" muted="" loop="" playsinline="" preload="none" aria-label="Sideways pull at the front shoulder anchor"></video><span class="tag">Backpack harness</span></div><figcaption>Sideways pull at the front shoulder anchor</figcaption></figure><figure class="thumb"><div class="vid"><video src="assets/video/vest-rig-vest.mp4" poster="assets/images/vest-rig-vest-poster.jpg" muted="" loop="" playsinline="" preload="none" aria-label="Same pull on the vest"></video><span class="tag">Inflated vest</span></div><figcaption>Same pull on the vest</figcaption></figure></div></article><article class="r r-featured has-photo" id="jrf"><div class="f-body"><div class="f-main"><p class="r-meta">NeuRRo Lab<span class="dot">·</span>Advisor: Chandramouli Krishnan<span class="dot">·</span>2025–present</p><h3>Faster Knee Joint Load Estimation</h3><p class="r-what">The force inside the knee cannot be measured directly in people, so it is estimated by simulation. Simulating every stride of a walking trial is slow, and most studies analyze only a few. My method averages all strides first and runs the simulation once. The result closely matches the all-stride analysis in a fraction of the time. I developed the pipeline independently and packaged it as an open-source MATLAB GUI, so researchers and clinicians who have never used OpenSim can run it.</p><p class="r-status">Co-first author · Journal of Biomechanics, revision submitted</p><ul class="nums rowed"><li><b>84%</b><span>less run time than a 5-stride analysis</span></li><li><b>&gt;99%</b><span>less run time than analyzing every stride</span></li><li><b>0.027 / 0.022 BW</b><span>RMSE vs. all strides (ACL / cerebral palsy groups)</span></li></ul></div><figure class="f-photo"><img src="assets/images/embc-poster.jpg" alt="Penghui Li standing next to his poster at IEEE EMBC 2026" loading="lazy"><figcaption>Poster at IEEE EMBC 2026, Toronto</figcaption></figure></div><figure class="hero below"><div class="slides n2" style="aspect-ratio:1600/834"><div class="slide s0"><div class="sbox" style="aspect-ratio:1600/753"><img src="assets/images/jrf-gui-qc.jpg" alt="GUI pre-processing tab: about 96 vertical ground reaction force curves in light blue with their ensemble mean in red, a stride table, and auto-rejection sliders" loading="lazy"><div class="ann" aria-hidden="true"><svg viewBox="0 0 1600 753" preserveAspectRatio="none"><line x1="1270" y1="360" x2="1077.4" y2="332.5"></line><polygon points="1060,330 1078.7,323.8 1076.2,341.2"></polygon><line x1="600" y1="420" x2="635.9" y2="269.1"></line><polygon points="640,252 644.5,271.2 627.4,267.1"></polygon></svg><span class="note middle" style="left:79.38%;top:50.46%">96 strides, screened</span><span class="note middle" style="left:37.50%;top:58.43%">Averaged into one stride</span></div><span class="tag">1 · Screen and average strides</span></div></div><div class="slide s1"><div class="sbox" style="aspect-ratio:1600/834"><img src="assets/images/jrf-gui-results.jpg" alt="GUI results tab: knee contact force and knee moment over the gait cycle for two walking conditions, with a pipeline log listing IK, ID, SO and JRA steps" loading="lazy"><div class="ann" aria-hidden="true"><svg viewBox="0 0 1600 834" preserveAspectRatio="none"><line x1="1085" y1="75" x2="1079.6" y2="75.0"></line><polygon points="1062,75 1079.6,66.2 1079.6,83.8"></polygon><line x1="700" y1="370" x2="571.2" y2="213.6"></line><polygon points="560,200 578.0,208.0 564.4,219.2"></polygon></svg><span class="note start" style="left:68.13%;top:8.99%">One OpenSim run per condition</span><span class="note middle" style="left:45.00%;top:46.76%">Knee load, two walking conditions</span></div><span class="tag">2 · Run once, compare loads</span></div></div></div><figcaption>The GUI screens the 96 strides of one walking block and averages them into one. It then runs the simulation once and plots the knee load for each walking condition.</figcaption></figure><div class="figblock"><h4 class="fig-title">Three modules of the GUI</h4><figure class="paperfig"><a class="plain" href="assets/images/jrf-pipeline.png" target="_blank" rel="noopener"><img src="assets/images/jrf-pipeline.png" alt="Pipeline diagram in three panels. Setup and Initialization takes the model, settings files, body mass and analyzed side. Data Pre-processing and Quality Control filters the data, detects heel strikes, rejects abnormal strides and averages the rest. Simulation and Visualization runs inverse kinematics, inverse dynamics, static optimization and joint reaction analysis, then plots knee joint reaction force." width="2400" height="1788" loading="lazy"></a><figcaption>Set up the model, screen and average the strides, then run OpenSim once and plot the knee load.</figcaption></figure></div></article><div class="earlier"><p class="label">Earlier projects</p><ul><li><b>Porous metal bone scaffolds designed from CT</b><span class="where">Sichuan University · 2024–2025</span><span class="tags"><i>CT to stiffness targets</i><i>Voronoi lattices in nTopology</i><i>Batch FEA in Abaqus</i></span></li><li><b>Robotic ultrasound with reinforcement learning</b><span class="where">Sichuan University · 2024–2025</span><span class="tags"><i>Franka Panda arm</i><i>Force, image and depth fusion</i><i>YOLOv5 target localization</i><i>SAC in simulation</i></span></li></ul></div></section><section id="tools" class="sec"><h2 class="sec-title">Teaching Tools</h2><article class="r r-featured r-tool"><div class="pair" style="grid-template-columns:0.767fr 1.372fr"><figure class="pair-item"><div class="vid"><video src="assets/video/pid-hardware.mp4" poster="assets/images/pid-hardware-poster.jpg" width="600" height="782" muted="" loop="" playsinline="" preload="none" aria-label="The linkage running the tuner's step tests"></video><span class="tag">Hardware · real time</span></div><figcaption>The linkage running the tuner's step tests</figcaption></figure><figure class="pair-item"><div class="vid"><video src="assets/video/pid-tuner.mp4" poster="assets/images/pid-tuner-poster.jpg" width="1100" height="802" muted="" loop="" playsinline="" preload="none" aria-label="The live step response for each test"></video><span class="tag">Tuner · 4× speed</span><div class="ann" aria-hidden="true"><svg viewBox="0 0 1100 802" preserveAspectRatio="none"><line x1="800" y1="190" x2="816.8" y2="129.7"></line><polygon points="820,118 822.6,131.3 810.9,128.0"></polygon><line x1="330" y1="700" x2="161.5" y2="756.2"></line><polygon points="150,760 159.6,750.4 163.4,761.9"></polygon></svg><span class="note middle" style="left:72.73%;top:26.18%">Target and ±8-count band</span><span class="note middle" style="left:38.18%;top:87.28%">Score for this trial</span></div></div><figcaption>The live step response for each test</figcaption></figure></div><div class="tool-head"><p class="r-meta">ME 350 Design and Manufacturing II<span class="dot">·</span>Supervisor: Chinedum Okwudire<span class="dot">·</span>2026–present</p><h3>Bayesian PID Tuner for ME 350</h3></div><div class="r-featured-body"><div class="r-text"><p class="r-what">Tuning a PID controller by hand takes many trials. This tool tunes the gains on each team's own linkage. It starts from the gains students found by hand, tests nearby values, and uses Bayesian optimization to choose what to try next. It keeps a result only when repeated runs confirm it. I built it in Python with an Arduino, packaged it as a Windows app, and set it up on the lab PCs.</p><p class="r-status">Used by over 230 students in ME 350 Lab 10, Fall 2026</p><ul class="nums"><li><b>29 / 47 / 27%</b><span>shorter settling time at three targets vs. relay autotuning</span></li><li><b>5 + 5</b><span>repeated runs before and after, so one lucky run cannot decide</span></li></ul></div><div class="phases" aria-label="How one tuning run proceeds"><p class="label">One tuning run</p><ol><li class="ph ph-base"><span class="sq"><i></i><i></i><i></i><i></i><i></i></span><b>Baseline</b><span>starting gains, 5 runs</span></li><li class="ph ph-near"><span class="sq"><i></i><i></i><i></i><i class="more"></i></span><b>Nearby</b><span>a few small changes</span></li><li class="ph ph-search"><span class="sq"><i></i><i></i><i></i><i class="more"></i></span><b>Bayesian search</b><span>GP model picks the next gains</span></li><li class="ph ph-repeat"><span class="sq"><i></i><i></i></span><b>Repeat</b><span>re-test promising gains</span></li><li class="ph ph-valid"><span class="sq"><i></i><i></i><i></i><i></i><i></i></span><b>Validate</b><span>tuned gains, 5 runs, compare</span></li></ol><p class="foot">Each square is one physical test on the linkage.</p><figure class="result"><img src="assets/images/pid-result.jpg" alt="Tuner result screen. Settling time over five validation repeats for the starting gains and the Bayesian gains, and a bar chart of the two means." width="1400" height="860" loading="lazy"><figcaption>The tuner's built-in results page. Five runs with the starting gains and five with the tuned gains, compared by settling time.</figcaption></figure></div></div><div class="for-students"><div class="card explainer"><p class="label">For students · explainer video</p><figure><video src="assets/video/pid-explainer.mp4" poster="assets/images/pid-explainer-poster.jpg" controls="" preload="none" playsinline="" width="1280" height="720" data-manual="1"></video></figure><h4>From Machine Learning to Bayesian PID Tuning</h4><p class="muted">Narrated explainer for Lab 10.</p></div><div class="card prompting"><p class="label">For students · lab exercises</p><h4>AI-assisted Arduino programming</h4><p class="muted">Over 230 ME 350 students used this module in Fall 2026. They follow a limit-switch walkthrough, then do the toggle-switch and proximity-sensor exercises on their own.</p><ol class="flow"><li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h4l1.5-4 3 8 3-8 3 8L18 12h4"></path></svg></span><b>Circuit</b><span>Describe the wiring</span></li><li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"></path><path d="M8 9h8M8 12h5"></path></svg></span><b>Prompt</b><span>Ask AI for code</span></li><li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"></path></svg></span><b>Explain</b><span>Say what each line does</span></li><li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1"></rect><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"></path></svg></span><b>Test</b><span>Run it on hardware</span></li></ol><div class="code-pair"><div class="code bad"><span>Without circuit facts</span><pre><code>pinMode(SW, INPUT_PULLUP);
-// pressed = LOW</code></pre></div><div class="code good"><span>With the course circuit</span><pre><code>pinMode(SW, INPUT);
-// pressed = HIGH</code></pre></div></div><p class="lesson">AI code often assumes an internal pull-up. The course circuit uses an external pull-down. Describing the circuit first catches the mistake.</p></div></div></article><div class="roles"><span class="label">Teaching roles</span><ul class="rows"><li><span class="when">Fall 2026</span><span><b>Instructional Assistant, ME 461 Automatic Control (Michigan)</b></span></li><li><span class="when">2026–present</span><span><b>Course development, ME 350 Design and Manufacturing II (Michigan)</b></span></li><li><span class="when">Spring 2025</span><span><b>Teaching Assistant, Statics and Mechanics of Materials (Sichuan University)</b></span></li><li><span class="when">Fall 2024</span><span><b>Teaching Assistant, Calculus I (Sichuan University)</b></span></li></ul></div></section><section id="publications" class="sec"><h2 class="sec-title">Publications</h2><ul class="pubs"><li><p class="p-title">Improving efficiency of joint reaction force estimation through a novel, open-source ensemble averaging approach</p><p class="muted"><span class="self">P. Li*</span>, T. E. Augenstein*, S. B. McDonough, R. Palmieri-Smith, C. Krishnan<span class="dot">·</span><i>Journal of Biomechanics, Revision submitted</i></p></li><li><p class="p-title">From wearer dimensions to installed torque: Design method and characterization of a soft pneumatic actuator for shoulder gravity compensation</p><p class="muted">M. Li*, <span class="self">P. Li*</span>, H. Liu, R. Zuo, D. Bruder<span class="dot">·</span><i>IEEE Transactions on Soft Robotics, Under review</i></p></li><li><p class="p-title">An anchoring system for upper-body soft wearable robots: Sizing and performance of an inflatable anchoring vest</p><p class="muted">M. Li*, H. Liu*, <span class="self">P. Li</span>, R. Zuo, D. Bruder<span class="dot">·</span><i>IEEE Robotics and Automation Letters, Under review</i></p></li><li><p class="p-title">Improving efficiency of joint reaction force estimation through a novel ensemble averaging approach</p><p class="muted"><span class="self">P. Li</span>, W. Zhou, S. B. McDonough, T. E. Augenstein, R. M. Palmieri-Smith, C. Krishnan<span class="dot">·</span><i>EMBC 2026, poster</i></p></li></ul><p class="foot">* equal contribution</p></section><section id="education" class="sec"><h2 class="sec-title">Education</h2><ul class="rows"><li><span class="when">2025–2027</span><span><b>University of Michigan</b><span class="muted"> · B.S.E. Mechanical Engineering</span><span class="muted line2">GPA 4.00/4.00 · Dean's List every semester</span></span></li><li><span class="when">2023–2025</span><span><b>Sichuan University</b><span class="muted"> · B.Eng. Mechanical Engineering</span><span class="muted line2">GPA 3.98/4.00 · National Scholarship ×2 (top 0.2%) · 1st of 300 in class</span></span></li></ul></section></main>
-<footer class="footer" id="footer"><div class="foot-inner"><span>Penghui Li · lpenghui@umich.edu</span></div></footer>
-<script src="content/home.js"></script>
-<script src="content/publications.js"></script>
-<script src="src/illustrations.js"></script>
-<script src="src/app.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <title>Penghui Li | Mechanical Engineering, University of Michigan</title>
+    <meta name="author" content="Penghui Li">
+    <meta name="description" content="Penghui Li is a mechanical engineering undergraduate at the University of Michigan working on soft wearable robotics, biomechanics, and control.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Penghui Li | Mechanical Engineering, University of Michigan">
+    <meta property="og:description" content="Penghui Li is a mechanical engineering undergraduate at the University of Michigan working on soft wearable robotics, biomechanics, and control.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lpenghui-um.github.io/">
+    <meta property="og:image" content="https://lpenghui-um.github.io/images/me.jpg">
+    <link rel="canonical" href="https://lpenghui-um.github.io/">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Penghui Li", "alternateName": "李鹏辉", "url": "https://lpenghui-um.github.io/", "image": "https://lpenghui-um.github.io/images/me.jpg", "email": "mailto:lpenghui@umich.edu", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Michigan"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Sichuan University"}, "knowsAbout": ["Soft robotics", "Wearable robotics", "Biomechanics", "Control"]}</script>
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">Penghui Li</h1>
+          <p>
+            I'm a mechanical engineering undergraduate at the <a href="https://me.engin.umich.edu/">University of Michigan</a> (B.S.E. expected May 2027).
+            I work on soft wearable robots with <a href="https://me.engin.umich.edu/people/faculty/daniel-bruder">Daniel Bruder</a> in the <a href="https://www.freelaboratory.org/">FREE Lab</a>, and on biomechanics with <a href="https://me.engin.umich.edu/people/faculty/chandramouli-krishnan">Chandramouli Krishnan</a> in the <a href="https://neurro-lab.engin.umich.edu/">NeuRRo Lab</a>.
+            I am also co-instructor of ME 350 Design and Manufacturing II with <a href="https://s2a-lab.engin.umich.edu/">Chinedum Okwudire</a>, where I build AI teaching tools.
+          </p>
+          <p>
+            I came to Michigan through a 2+2 dual-degree program with Sichuan University, where I spent my first two years. I want to build machines that work with the human body.
+          </p>
+          <p class="bio-links">
+            <a href="mailto:lpenghui@umich.edu">Email</a> &nbsp;/&nbsp;
+            <a href="https://github.com/lpenghui-um">GitHub</a> &nbsp;/&nbsp;
+            <a href="life.html">Outside the Lab</a>
+          </p>
+        </div>
+        <div class="bio-photo">
+          <img src="images/me.jpg" alt="Penghui Li" width="640" height="640">
+        </div>
+      </header>
+
+      <section class="section-header">
+        <h2>Research</h2>
+        <p>
+          I'm interested in wearable robotics, biomechanics, and control, and I like to test ideas on real hardware. Papers where I am co-first author are <span class="highlight">highlighted</span>. * marks equal contribution.
+        </p>
+      </section>
+
+      <section class="papers">
+      <article class="paper highlighted">
+        <div class="paper-media">
+          <div class="one"><video src="video/shoulder-gravity.mp4" poster="images/shoulder-gravity-poster.jpg" aria-label="A soft actuator holding up a mannequin arm with a 1 kg load" muted loop playsinline preload="metadata" data-auto></video></div>
+        </div>
+        <div class="paper-info">
+          <a href="shoulder.html" class="papertitle">From wearer dimensions to installed torque: Design method and characterization of a soft pneumatic actuator for shoulder gravity compensation</a>
+          <div class="paper-authors">M. Li*, <strong>P. Li</strong>*, H. Liu, R. Zuo, <a href="https://me.engin.umich.edu/people/faculty/daniel-bruder">D. Bruder</a></div>
+          <div class="paper-venue"><em>IEEE Transactions on Soft Robotics</em>, under review<br>U.S. provisional patent application filed, Nov 2026</div>
+          <div class="paper-links"><a href="shoulder.html">project page</a></div>
+          <p class="paper-desc">A fabric actuator, sized to its wearer, that holds the arm up against gravity. It held 14.6 N·m at full abduction on an instrumented mannequin.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one"><video src="video/vest-demo.mp4" poster="images/vest-demo-poster.jpg" aria-label="A shoulder actuator anchored to an inflated vest raising a mannequin arm" muted loop playsinline preload="metadata" data-auto></video></div>
+        </div>
+        <div class="paper-info">
+          <a href="vest.html" class="papertitle">An anchoring system for upper-body soft wearable robots: Sizing and performance of an inflatable anchoring vest</a>
+          <div class="paper-authors">M. Li*, H. Liu*, <strong>P. Li</strong>, R. Zuo, <a href="https://me.engin.umich.edu/people/faculty/daniel-bruder">D. Bruder</a></div>
+          <div class="paper-venue"><em>IEEE Robotics and Automation Letters</em>, under review<br>U.S. provisional patent application filed, Nov 2026</div>
+          <div class="paper-links"><a href="vest.html">project page</a></div>
+          <p class="paper-desc">An inflatable vest that lets soft actuators mount anywhere on the torso. It had 66–86% less anchor slip than a backpack harness at a fifth of the weight.</p>
+        </div>
+      </article>
+      <article class="paper highlighted">
+        <div class="paper-media">
+          <div class="one"><img src="images/jrf-thumb.jpg" alt="Knee contact force and knee moment over the gait cycle for two walking conditions" class="contain" loading="lazy"></div>
+        </div>
+        <div class="paper-info">
+          <a href="jrf.html" class="papertitle">Improving efficiency of joint reaction force estimation through a novel, open-source ensemble averaging approach</a>
+          <div class="paper-authors"><strong>P. Li</strong>*, T. E. Augenstein*, S. B. McDonough, R. Palmieri-Smith, <a href="https://me.engin.umich.edu/people/faculty/chandramouli-krishnan">C. Krishnan</a></div>
+          <div class="paper-venue"><em>Journal of Biomechanics</em>, revision submitted</div>
+          <div class="paper-links"><a href="jrf.html">project page</a></div>
+          <p class="paper-desc">Averaging all strides before simulation cuts knee-load computation by over 99%, with about a third of the error of the usual 5-stride analysis. Released as an open-source MATLAB GUI.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one"><img src="images/embc-thumb.jpg" alt="Penghui Li next to his poster at IEEE EMBC 2026" loading="lazy"></div>
+        </div>
+        <div class="paper-info">
+          <a href="jrf.html" class="papertitle">Improving efficiency of joint reaction force estimation through a novel ensemble averaging approach</a>
+          <div class="paper-authors"><strong>P. Li</strong>, W. Zhou, S. B. McDonough, T. E. Augenstein, R. M. Palmieri-Smith, <a href="https://me.engin.umich.edu/people/faculty/chandramouli-krishnan">C. Krishnan</a></div>
+          <div class="paper-venue"><em>IEEE EMBC</em>, 2026 (poster)</div>
+          <p class="paper-desc">Poster on the ensemble averaging method, tested on five participants after ACL reconstruction. Presented in Toronto.</p>
+        </div>
+      </article>
+      </section>
+
+      <section class="section-header">
+        <h2>Teaching</h2>
+      </section>
+
+      <section class="papers">
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one"><video src="video/pid-hardware.mp4" poster="images/pid-hardware-poster.jpg" aria-label="A motor-driven linkage stepping between targets during PID tuning" style="object-position: center 75%;" muted loop playsinline preload="metadata" data-auto></video></div>
+        </div>
+        <div class="paper-info">
+          <a href="pid.html" class="papertitle">Bayesian PID Tuner for ME 350</a>
+          <div class="paper-authors"><strong>P. Li</strong>, with <a href="https://s2a-lab.engin.umich.edu/">Chinedum Okwudire</a></div>
+          <div class="paper-venue">Co-instructor, ME 350 Design and Manufacturing II, 2026–present</div>
+          <div class="paper-links"><a href="pid.html">project page</a></div>
+          <p class="paper-desc">Tunes PID gains on each team's own linkage with Bayesian optimization. It settled 27–47% faster than a relay-based autotuner, and over 230 students used it.</p>
+        </div>
+      </article>
+      </section>
+
+      <section class="section-header">
+        <h2>Miscellanea</h2>
+      </section>
+
+      <section class="misc">
+      <div class="misc-row">
+        <div class="misc-badge">
+          <div class="colored-box" style="background-color: #edd892;">
+            <h2>Teaching</h2>
+          </div>
+        </div>
+        <div class="misc-links">
+            <div><strong>Co-instructor</strong>, ME 350 Design and Manufacturing II, Michigan, 2026–present</div>
+            <div><strong>Instructional Assistant</strong>, ME 461 Automatic Control, Michigan, Fall 2026</div>
+            <div><strong>Teaching Assistant</strong>, Statics and Mechanics of Materials, Sichuan University, Spring 2025</div>
+            <div><strong>Teaching Assistant</strong>, Calculus I, Sichuan University, Fall 2024</div>
+        </div>
+      </div>
+      <div class="misc-row">
+        <div class="misc-badge">
+          <div class="colored-box" style="background-color: #aaba9e;">
+            <h2>Education</h2>
+          </div>
+        </div>
+        <div class="misc-links">
+            <div><strong>University of Michigan</strong>, B.S.E. Mechanical Engineering, 2025–2027</div>
+            <div>GPA <strong>4.00/4.00</strong></div>
+            <div>Dean's List every semester</div>
+            <div><span class="gap"></span><strong>Sichuan University</strong>, B.Eng. Mechanical Engineering, 2023–2025</div>
+            <div>2+2 dual-degree program, degree expected 2027</div>
+            <div>GPA <strong>3.98/4.00</strong></div>
+            <div>Ranked <strong>1/300</strong> in first-year cohort and <strong>1/50</strong> in major</div>
+            <div>National Scholarship ×2 (<strong>top 0.2%</strong>)</div>
+        </div>
+      </div>
+      <div class="misc-row">
+        <div class="misc-badge">
+          <div class="colored-box" style="background-color: #c6b89e;">
+            <h2>Earlier Projects</h2>
+          </div>
+        </div>
+        <div class="misc-links">
+            <div>Autonomous robotic ultrasound with multimodal perception and reinforcement learning, Sichuan University, 2024–2025</div>
+            <div>AI-driven reconstruction of random-lattice porous metal bone scaffolds, Sichuan University, 2024–2025</div>
+        </div>
+      </div>
+      <div class="misc-row">
+        <div class="misc-badge">
+          <div class="colored-box" style="background-color: #fcb97d;">
+            <h2>Outside the Lab</h2>
+          </div>
+        </div>
+        <div class="misc-links">
+            <div><a href="life.html">Open-water swimming, xiangqi, and a Bichon Frise named Pepsi</a></div>
+        </div>
+      </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>Design and source code from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron's website</a>.</p>
+      </footer>
+    </main>
+    <script src="site.js"></script>
+  </body>
 </html>

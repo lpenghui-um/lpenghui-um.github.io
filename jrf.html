@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Improving efficiency of joint reaction force estimation through a novel, open-source ensemble averaging approach | Penghui Li</title>
+    <meta name="author" content="Penghui Li">
+    <meta name="description" content="An ensemble averaging method and open-source MATLAB GUI for faster knee joint reaction force estimation in OpenSim.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Improving efficiency of joint reaction force estimation through a novel, open-source ensemble averaging approach | Penghui Li">
+    <meta property="og:description" content="An ensemble averaging method and open-source MATLAB GUI for faster knee joint reaction force estimation in OpenSim.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lpenghui-um.github.io/jrf.html">
+    <meta property="og:image" content="https://lpenghui-um.github.io/images/embc-thumb.jpg">
+    <link rel="canonical" href="https://lpenghui-um.github.io/jrf.html">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page project">
+      <nav class="crumb"><a href="index.html">Penghui Li</a> &nbsp;/&nbsp; Project</nav>
+      <h1 class="name">Improving efficiency of joint reaction force estimation through a novel, open-source ensemble averaging approach</h1>
+      <p class="byline"><strong>P. Li</strong>*, T. E. Augenstein*, S. B. McDonough, R. Palmieri-Smith, <a href="https://me.engin.umich.edu/people/faculty/chandramouli-krishnan">C. Krishnan</a> &nbsp;(* equal contribution)</p>
+      <p class="byline venue"><em>Journal of Biomechanics</em>, revision submitted &nbsp;·&nbsp; <em>IEEE EMBC</em>, 2026 (poster)</p>
+
+      <section class="prose">
+        <p>The force inside the knee cannot be measured directly, so it is estimated by musculoskeletal simulation. Simulating every stride of a walking trial is slow, and most studies use about five. My method averages all strides first, restores time from the mean stride duration, and runs the simulation once.</p>
+        <p>It was both faster and closer to the all-stride result than the usual 5-stride analysis, in 5 participants after ACL reconstruction and 5 with cerebral palsy. I built the pipeline independently and released it as an open-source MATLAB GUI, so researchers and clinicians who have never used OpenSim can run it.</p>
+      </section>
+<ul class="stats"><li><b>&gt;99%</b>less computation time than simulating every stride</li><li><b>0.027 BW</b>knee load error, vs. 0.078 BW for 5 strides (ACL group)</li><li><b>0.022 BW</b>vs. 0.052 BW for 5 strides (cerebral palsy group)</li></ul><figure class="hero shot"><div class="media"><img src="images/jrf-gui-qc.jpg" alt="GUI pre-processing tab: about 96 vertical ground reaction force curves in light blue with their ensemble mean in red, a stride table, and auto-rejection sliders" width="1600" height="753" loading="lazy"><div class="ann" aria-hidden="true"><svg viewBox="0 0 1600 753" preserveAspectRatio="none"><line x1="1270" y1="360" x2="1077.4" y2="332.5"/><polygon points="1060,330 1078.7,323.8 1076.2,341.2"/><line x1="600" y1="420" x2="635.9" y2="269.1"/><polygon points="640,252 644.5,271.2 627.4,267.1"/></svg><span class="note middle" style="left:79.38%;top:50.46%">96 strides, screened</span><span class="note middle" style="left:37.50%;top:58.43%">Averaged into one stride</span></div></div><figcaption>Step 1. The GUI screens the 96 strides of one walking block and averages them into one.</figcaption></figure><figure class="hero shot"><div class="media"><img src="images/jrf-gui-results.jpg" alt="GUI results tab: knee contact force and knee moment over the gait cycle for two walking conditions, with a pipeline log listing IK, ID, SO and JRA steps" width="1600" height="834" loading="lazy"><div class="ann" aria-hidden="true"><svg viewBox="0 0 1600 834" preserveAspectRatio="none"><line x1="1085" y1="75" x2="1079.6" y2="75.0"/><polygon points="1062,75 1079.6,66.2 1079.6,83.8"/><line x1="700" y1="370" x2="571.2" y2="213.6"/><polygon points="560,200 578.0,208.0 564.4,219.2"/></svg><span class="note start" style="left:68.12%;top:8.99%">One OpenSim run per condition</span><span class="note middle" style="left:45.00%;top:46.76%">Knee load, two walking conditions</span></div></div><figcaption>Step 2. It runs the simulation once and plots the knee load for each walking condition.</figcaption></figure>
+      <section class="prose"><h2>Three modules of the GUI</h2></section><figure class="hero"><div class="media"><a href="images/jrf-pipeline.png"><img src="images/jrf-pipeline.png" alt="Pipeline diagram in three panels. Setup and Initialization takes the model, settings files, body mass and analyzed side. Data Pre-processing and Quality Control filters the data, detects heel strikes, rejects abnormal strides and averages the rest. Simulation and Visualization runs inverse kinematics, inverse dynamics, static optimization and joint reaction analysis, then plots knee joint reaction force." width="2400" height="1788" loading="lazy"></a></div><figcaption>Set up the model, screen and average the strides, then run OpenSim once and plot the knee load.</figcaption></figure><figure class="narrow"><div class="media"><img src="images/embc-poster.jpg" alt="Penghui Li standing next to his poster at IEEE EMBC 2026" width="1000" height="1333" loading="lazy"></div><figcaption>Poster at IEEE EMBC 2026, Toronto</figcaption></figure>
+      <p class="back"><a href="index.html">Back to homepage</a></p>
+
+      <footer class="site-footer">
+        <p>Design and source code from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron's website</a>.</p>
+      </footer>
+    </main>
+    <script src="site.js"></script>
+  </body>
+</html>

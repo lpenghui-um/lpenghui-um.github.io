@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>From wearer dimensions to installed torque: Design method and characterization of a soft pneumatic actuator for shoulder gravity compensation | Penghui Li</title>
+    <meta name="author" content="Penghui Li">
+    <meta name="description" content="A soft pneumatic actuator, sized from the wearer&#x27;s arm, that supports the shoulder against gravity.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="From wearer dimensions to installed torque: Design method and characterization of a soft pneumatic actuator for shoulder gravity compensation | Penghui Li">
+    <meta property="og:description" content="A soft pneumatic actuator, sized from the wearer&#x27;s arm, that supports the shoulder against gravity.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lpenghui-um.github.io/shoulder.html">
+    <meta property="og:image" content="https://lpenghui-um.github.io/images/shoulder-gravity-poster.jpg">
+    <link rel="canonical" href="https://lpenghui-um.github.io/shoulder.html">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page project">
+      <nav class="crumb"><a href="index.html">Penghui Li</a> &nbsp;/&nbsp; Project</nav>
+      <h1 class="name">From wearer dimensions to installed torque: Design method and characterization of a soft pneumatic actuator for shoulder gravity compensation</h1>
+      <p class="byline">M. Li*, <strong>P. Li</strong>*, H. Liu, R. Zuo, <a href="https://me.engin.umich.edu/people/faculty/daniel-bruder">D. Bruder</a> &nbsp;(* equal contribution)</p>
+      <p class="byline venue"><em>IEEE Transactions on Soft Robotics</em>, under review &nbsp;·&nbsp; U.S. provisional patent application filed, Nov 2026</p>
+<figure class="hero"><div class="media"><video src="video/shoulder-gravity.mp4" poster="images/shoulder-gravity-poster.jpg" width="1280" height="796" muted loop playsinline preload="metadata" data-auto></video><span class="tag">Real time</span><div class="ann" aria-hidden="true"><svg viewBox="0 0 1280 796" preserveAspectRatio="none"><line x1="1120" y1="190" x2="1001.4" y2="103.3"/><polygon points="990,95 1005.5,97.6 997.2,109.0"/></svg><span class="note middle" style="left:87.50%;top:26.38%">Soft actuator, inflated</span><span class="note middle" style="left:43.75%;top:76.63%">Let go anywhere: the arm stays</span></div></div><figcaption>Gravity support with a 1 kg load. The arm is moved by hand and released, and the actuator holds it in place.</figcaption></figure>
+      <section class="prose">
+        <p>This fabric actuator inflates to hold the arm up against gravity, for people with weak shoulders. Soft actuators like it are tested flat on a bench but worn wrapped over a moving shoulder, where they are weakest exactly when the arm needs the most torque. We size the actuator from the wearer's arm, then use its path length from motion capture to turn bench force into shoulder torque.</p>
+        <p>I co-designed and built the actuator, proposed the bench-to-shoulder mapping, calibrated the IMU posture sensing, and built the model that sets the holding pressure for each angle and load. All installed tests are on a mannequin scaled to the wearer.</p>
+      </section>
+<ul class="stats"><li><b>14.6 N·m</b>held at full abduction with a 2 kg load (9.1 N·m needed)</li><li><b>245 N</b>at 207 kPa and 7 cm contraction (model: 235 N)</li><li><b>15.4 → 0.95 kPa</b>pressure prediction error after load correction</li></ul>
+      <div class="mosaic"><figure class="big"><div class="media"><img src="images/shoulder-sensing.jpg" alt="Actuator installed on the mannequin shoulder, with motion-capture markers along it and three small circuit boards on the trunk, upper arm and forearm" width="900" height="940" loading="lazy"><div class="ann" aria-hidden="true"><svg viewBox="0 0 900 940" preserveAspectRatio="none"><line x1="262" y1="92" x2="389.0" y2="149.9"/><polygon points="398,154 386.9,154.4 391.0,145.4"/><line x1="300" y1="80" x2="474.6" y2="136.9"/><polygon points="484,140 473.1,141.6 476.1,132.2"/><line x1="470" y1="670" x2="556.0" y2="555.9"/><polygon points="562,548 560.0,558.9 552.1,552.9"/><line x1="538" y1="680" x2="703.6" y2="577.2"/><polygon points="712,572 706.2,581.4 701.0,573.0"/><line x1="545" y1="706" x2="713.4" y2="801.1"/><polygon points="722,806 710.9,805.4 715.8,796.8"/></svg><span class="note middle" style="left:22.78%;top:7.66%">Motion-capture markers</span><span class="note middle" style="left:52.22%;top:73.40%">IMU boards (×3)</span></div></div><figcaption>Markers give the true arm angle. The IMU boards estimate it without cameras (0.78° error) and can also take EMG input, not used yet.</figcaption></figure><div><figure class=""><div class="media"><img src="images/shoulder-making.jpg" alt="CNC heat sealing the actuator pattern into blue TPU-coated fabric" width="1200" height="920" loading="lazy"></div><figcaption>CNC heat sealing</figcaption></figure><figure class=""><div class="media"><video src="video/shoulder-planar.mp4" poster="images/shoulder-planar-poster.jpg" width="540" height="608" muted loop playsinline preload="metadata" data-auto></video><span class="tag">Bench test</span></div><figcaption>Flat force test</figcaption></figure></div></div>
+
+      <p class="back"><a href="index.html">Back to homepage</a></p>
+
+      <footer class="site-footer">
+        <p>Design and source code from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron's website</a>.</p>
+      </footer>
+    </main>
+    <script src="site.js"></script>
+  </body>
+</html>

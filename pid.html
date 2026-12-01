@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Bayesian PID Tuner for ME 350 | Penghui Li</title>
+    <meta name="author" content="Penghui Li">
+    <meta name="description" content="A Bayesian optimization tool that tunes PID gains on student hardware in ME 350 at the University of Michigan.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Bayesian PID Tuner for ME 350 | Penghui Li">
+    <meta property="og:description" content="A Bayesian optimization tool that tunes PID gains on student hardware in ME 350 at the University of Michigan.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lpenghui-um.github.io/pid.html">
+    <meta property="og:image" content="https://lpenghui-um.github.io/images/pid-tuner-poster.jpg">
+    <link rel="canonical" href="https://lpenghui-um.github.io/pid.html">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page project">
+      <nav class="crumb"><a href="index.html">Penghui Li</a> &nbsp;/&nbsp; Project</nav>
+      <h1 class="name">Bayesian PID Tuner for ME 350</h1>
+      <p class="byline"><strong>P. Li</strong>, with <a href="https://s2a-lab.engin.umich.edu/">Chinedum Okwudire</a></p>
+      <p class="byline venue">Co-instructor, ME 350 Design and Manufacturing II, University of Michigan, 2026–present</p>
+
+      <div class="pair"><figure class=""><div class="media"><video src="video/pid-hardware.mp4" poster="images/pid-hardware-poster.jpg" width="600" height="782" muted loop playsinline preload="metadata" data-auto></video><span class="tag">Hardware · real time</span></div><figcaption>The linkage running the tuner's step tests</figcaption></figure><figure class=""><div class="media"><video src="video/pid-tuner.mp4" poster="images/pid-tuner-poster.jpg" width="1100" height="802" muted loop playsinline preload="metadata" data-auto></video><span class="tag">Tuner · 4× speed</span><div class="ann" aria-hidden="true"><svg viewBox="0 0 1100 802" preserveAspectRatio="none"><line x1="800" y1="190" x2="816.8" y2="129.7"/><polygon points="820,118 822.6,131.3 810.9,128.0"/><line x1="330" y1="700" x2="161.5" y2="756.2"/><polygon points="150,760 159.6,750.4 163.4,761.9"/></svg><span class="note middle" style="left:72.73%;top:26.18%">Target and ±8-count band</span><span class="note middle" style="left:38.18%;top:87.28%">Score for this trial</span></div></div><figcaption>The live step response for each test</figcaption></figure></div>
+
+      <section class="prose">
+        <p>In ME 350, a required design course, every team tunes a PID controller by hand on the linkage it built. This tool takes over from their hand-tuned gains. It runs step tests on the real hardware, lets Bayesian optimization choose the next gains to try, and keeps a result only when repeated runs confirm it.</p>
+        <p>I designed and built it independently, packaged it as a Windows app with software travel limits, and deployed it on the lab PCs.</p>
+      </section>
+<ul class="stats"><li><b>27–47%</b>shorter settling time than a relay-based autotuner</li><li><b>5 + 5</b>baseline and validation runs, so one lucky run cannot decide</li><li><b>230+</b>students used it in Lab 10, Fall 2026</li></ul>
+      <section class="prose">
+        <h2>One tuning run</h2>
+        <ol class="phases">
+          <li><b>Baseline.</b> Starting gains, 5 runs.</li>
+          <li><b>Nearby.</b> A few small changes to the gains.</li>
+          <li><b>Bayesian search.</b> A Gaussian process model picks the next gains.</li>
+          <li><b>Repeat.</b> Promising gains are tested again.</li>
+          <li><b>Validate.</b> Tuned gains, 5 runs, compared with the baseline.</li>
+        </ol>
+      </section>
+<figure class="hero"><div class="media"><img src="images/pid-result.jpg" alt="Tuner result screen. Settling time over five validation repeats for the starting gains and the Bayesian gains, and a bar chart of the two means." width="1400" height="860" loading="lazy"></div><figcaption>The tuner's built-in results page. Five runs with the starting gains and five with the tuned gains, compared by settling time.</figcaption></figure>
+      <section class="prose"><h2>Explainer video</h2></section><figure class="hero"><div class="media"><video src="video/pid-explainer.mp4" poster="images/pid-explainer-poster.jpg" width="1280" height="720" controls playsinline preload="none"></video></div><figcaption>From Machine Learning to Bayesian PID Tuning. Narrated explainer for Lab 10.</figcaption></figure>
+      <section class="prose">
+        <h2>AI-assisted Arduino programming</h2>
+        <p>A second module teaches students to write Arduino code with AI and check it themselves. They follow a limit-switch walkthrough, then do the toggle-switch and proximity-sensor exercises on their own.</p>
+        <ol class="flow">
+          <li><b>Circuit</b>Describe the wiring</li>
+          <li><b>Prompt</b>Ask AI for code</li>
+          <li><b>Explain</b>Say what each line does</li>
+          <li><b>Test</b>Run it on hardware</li>
+        </ol>
+        <div class="codes">
+          <div><span>Without circuit facts</span><pre class="bad">pinMode(SW, INPUT_PULLUP);
+// pressed = LOW</pre></div>
+          <div><span>With the course circuit</span><pre class="good">pinMode(SW, INPUT);
+// pressed = HIGH</pre></div>
+        </div>
+        <p>AI code often assumes an internal pull-up. The course circuit uses an external pull-down. Describing the circuit first catches the mistake.</p>
+      </section>
+
+      <p class="back"><a href="index.html">Back to homepage</a></p>
+
+      <footer class="site-footer">
+        <p>Design and source code from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron's website</a>.</p>
+      </footer>
+    </main>
+    <script src="site.js"></script>
+  </body>
+</html>
